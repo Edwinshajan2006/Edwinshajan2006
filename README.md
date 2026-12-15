@@ -35,7 +35,6 @@ I enjoy learning by building practical projects across software and hardware, ex
 ## Connect
 
 - GitHub: [@Edwinshajan2006](https://github.com/Edwinshajan2006)
-- LinkedIn: [Edwin Shajan](https://www.linkedin.com/in/edwin-shajan/)
 
 ---
 
